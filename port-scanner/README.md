@@ -24,6 +24,7 @@ Ferramenta de varredura de portas desenvolvida em Python para fins educacionais 
 ### Pré-requisitos
 
 - Python 3.x
+- Recomendado: executar pelo **PowerShell** (não pelo CMD)
 
 ### Instalação
 
@@ -32,6 +33,12 @@ git clone https://github.com/maitefsz/port-scanner.git
 cd port-scanner
 ```
 
+## Como usar
+
+### Pré-requisitos
+- Python 3.x
+- Recomendado: executar pelo **PowerShell** (não pelo CMD)
+
 ### Execução
 
 **Escanear um IP diretamente:**
@@ -39,9 +46,9 @@ cd port-scanner
 python scanner.py -i 192.168.1.1
 ```
 
-**Escanear uma lista de IPs a partir de um arquivo:**
+**Se o comando `python` não for reconhecido, use o caminho completo:**
 ```bash
-python scanner.py -f lista_ips.txt
+& 'C:\Users\SeuUsuario\AppData\Local\Programs\Python\Python312\python.exe' scanner.py -i 192.168.1.1
 ```
 
 **Ver ajuda:**
